@@ -9,7 +9,7 @@
 /**
  * OR logic gate - outputs true if either Condition A or Condition B is true.
  */
-UCLASS()
+UCLASS(meta = (ClassIcon = "/ActorIO/AssetIcons/S_OR"))
 class ACTORIO_API ALogic_OR : public ALogicActorBase
 {
 	GENERATED_BODY()
@@ -18,10 +18,6 @@ public:
 
 	/** Default constructor. */
 	ALogic_OR();
-
-	/** Icon for the actor. */
-	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Actor IO")
-	UTexture2D* Icon;
 
 protected:
 

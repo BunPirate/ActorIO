@@ -10,7 +10,7 @@
  * NAND logic gate - outputs false only when both Condition A and Condition B are true.
  * NAND is the inverse of AND.
  */
-UCLASS()
+UCLASS(meta = (ClassIcon = "/ActorIO/AssetIcons/S_NAND"))
 class ACTORIO_API ALogic_NAND : public ALogicActorBase
 {
 	GENERATED_BODY()
@@ -19,10 +19,6 @@ public:
 
 	/** Default constructor. */
 	ALogic_NAND();
-
-	/** Icon for the actor. */
-	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Actor IO")
-	UTexture2D* Icon;
 
 protected:
 

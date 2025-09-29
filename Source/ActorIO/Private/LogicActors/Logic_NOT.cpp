@@ -10,8 +10,6 @@ ALogic_NOT::ALogic_NOT()
 	bInitialCondition = false;
 	bCondition = false;
 
-	Icon = nullptr;
-
 #if WITH_EDITORONLY_DATA
 	ConstructorHelpers::FObjectFinderOptional<UTexture2D> SpriteTexture(TEXT("/ActorIO/AssetIcons/S_NOT"));
 	if (SpriteComponent && SpriteTexture.Succeeded())

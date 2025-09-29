@@ -9,7 +9,7 @@
 /**
  * XOR logic gate - outputs true if exactly one of Condition A or Condition B is true.
  */
-UCLASS()
+UCLASS(meta = (ClassIcon = "/ActorIO/AssetIcons/S_XOR"))
 class ACTORIO_API ALogic_XOR : public ALogicActorBase
 {
 	GENERATED_BODY()
@@ -18,10 +18,6 @@ public:
 
 	/** Default constructor. */
 	ALogic_XOR();
-
-	/** Icon for the actor. */
-	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Actor IO")
-	UTexture2D* Icon;
 
 protected:
 

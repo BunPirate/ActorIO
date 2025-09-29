@@ -9,7 +9,7 @@
 /**
  * 
  */
-UCLASS()
+UCLASS(meta = (ClassIcon = "/ActorIO/AssetIcons/S_AND"))
 class ACTORIO_API ALogic_AND : public ALogicActorBase
 {
 	GENERATED_BODY()
@@ -18,10 +18,6 @@ public:
 
 	/** Default constructor. */
 	ALogic_AND();
-
-	/** Icon for the actor. */
-	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Actor IO")
-	UTexture2D* Icon;
 
 protected:
 

@@ -12,8 +12,6 @@ ALogic_AND::ALogic_AND()
 	bConditionA = false;
 	bConditionB = false;
 
-	Icon = nullptr;
-
 #if WITH_EDITORONLY_DATA
 	ConstructorHelpers::FObjectFinderOptional<UTexture2D> SpriteTexture(TEXT("/ActorIO/AssetIcons/S_AND"));
 	if (SpriteComponent && SpriteTexture.Succeeded())

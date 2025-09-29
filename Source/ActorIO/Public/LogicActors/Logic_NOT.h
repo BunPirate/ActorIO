@@ -9,7 +9,7 @@
 /**
  * NOT logic gate - inverts the input condition.
  */
-UCLASS()
+UCLASS(meta = (ClassIcon = "/ActorIO/AssetIcons/S_NOT"))
 class ACTORIO_API ALogic_NOT : public ALogicActorBase
 {
 	GENERATED_BODY()
@@ -18,10 +18,6 @@ public:
 
 	/** Default constructor. */
 	ALogic_NOT();
-
-	/** Icon for the actor. */
-	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Actor IO")
-	UTexture2D* Icon;
 
 protected:
 

@@ -12,8 +12,6 @@ ALogic_NAND::ALogic_NAND()
 	bConditionA = false;
 	bConditionB = false;
 
-	Icon = nullptr;
-
 #if WITH_EDITORONLY_DATA
 	ConstructorHelpers::FObjectFinderOptional<UTexture2D> SpriteTexture(TEXT("/ActorIO/AssetIcons/S_NAND"));
 	if (SpriteComponent && SpriteTexture.Succeeded())

@@ -12,8 +12,6 @@ ALogic_XOR::ALogic_XOR()
 	bConditionA = false;
 	bConditionB = false;
 
-	Icon = nullptr;
-
 #if WITH_EDITORONLY_DATA
 	ConstructorHelpers::FObjectFinderOptional<UTexture2D> SpriteTexture(TEXT("/ActorIO/AssetIcons/S_XOR"));
 	if (SpriteComponent && SpriteTexture.Succeeded())

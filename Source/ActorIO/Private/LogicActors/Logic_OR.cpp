@@ -12,8 +12,6 @@ ALogic_OR::ALogic_OR()
 	bConditionA = false;
 	bConditionB = false;
 
-	Icon = nullptr;
-
 #if WITH_EDITORONLY_DATA
 	ConstructorHelpers::FObjectFinderOptional<UTexture2D> SpriteTexture(TEXT("/ActorIO/AssetIcons/S_OR"));
 	if (SpriteComponent && SpriteTexture.Succeeded())
